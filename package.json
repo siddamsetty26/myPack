@@ -6,7 +6,7 @@
     "main": "text",
     "repository" :  {
         "type" : "git",
-        //"url": 
+        "url": https://github.com/siddamsetty26/myPack
     },
     "keywords" : {
         "text",
