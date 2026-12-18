@@ -1,17 +1,17 @@
 {
     "author": "Saritha",
-    "name": "Redactify",
+    "name": "myPack",
     "version": "0.1.1",
-    "description": "Removes words out of text",
+    "description": "Replaces **** out of text",
     "main": "text",
     "repository" :  {
         "type" : "git",
-        "url": https://github.com/siddamsetty26/myPack
+        "url": "https://github.com/siddamsetty26/myPack"
     },
-    "keywords" : {
+    "keywords" : [
         "text",
         "words"
-    }
+],
     "dependencies": { 
         "express" : "latest"
     },
