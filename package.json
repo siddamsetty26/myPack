@@ -1,6 +1,6 @@
 {
     "author": "Saritha",
-    "name": "@siddamsetty/myPack",
+    "name": "mypack",
     "version": "0.1.1",
     "description": "Replaces **** out of text",
     "main": "text",
