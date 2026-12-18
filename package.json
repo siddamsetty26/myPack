@@ -1,0 +1,21 @@
+{
+    "author": "Saritha",
+    "name": "Redactify",
+    "version": "0.1.1",
+    "description": "Removes words out of text",
+    "main": "text",
+    "repository" :  {
+        "type" : "git",
+        //"url": 
+    },
+    "keywords" : {
+        "text",
+        "words"
+    }
+    "dependencies": { 
+        "express" : "latest"
+    },
+    "engines": {
+        "node": "*"
+    }
+}
